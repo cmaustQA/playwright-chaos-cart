@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+
+# Playwright specific
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment variables
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
